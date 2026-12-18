@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bro's Website 😂</title>
+    <style>
+        body {
+            background: black;
+            color: white;
+            text-align: center;
+            font-family: Arial;
+            margin-top: 100px;
+        }
+
+        a {
+            color: cyan;
+            font-size: 25px;
+        }
+
+        h1 {
+            color: red;
+            font-size: 60px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Welcome Bro 😎</h2>
+
+    <p>Click this hyperlink to continue:</p>
+
+    <a href="#" onclick="showPrank(); return false;">
+        Click Here
+    </a>
+
+    <div id="result"></div>
+
+    <script>
+        function showPrank() {
+            document.getElementById("result").innerHTML =
+                "<h1>GAY 😂🏳️‍🌈</h1>" +
+                "<h2>Bro got exposed 💀</h2>";
+        }
+    </script>
+
+</body>
+</html>
